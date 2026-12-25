@@ -5,3 +5,5 @@ pydantic>=2.8
 python-dotenv>=1.0
 mcp[cli]>=2.0.0
 requests>=2.31
+psycopg2-binary>=2.9
+psycopg[binary]>=3.2
