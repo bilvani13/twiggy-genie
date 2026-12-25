@@ -1,6 +1,5 @@
 
-const API = window.TWIGGY_API_BASE || "http://localhost:8000";
-
+const API = window.TWIGGY_API_BASE || "https://twiggy-genie-nld7.onrender.com";
 let token = localStorage.getItem("twiggy_token") || "";
 let lastConfirmation = "";
 let highValuePending = false;
